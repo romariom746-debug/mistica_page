@@ -8,7 +8,7 @@ O backend foi desenvolvido em PHP e processa as mensagens de contato enviadas at
 
 ### contact.php
 
-- Localização: `c:\Users\romar\Desktop\cliente\contact.php`
+- Localização: 'contact.php`
 - Responsável por: Receber, validar e processar as mensagens de contato
 
 ## ⚙️ Como Funciona
