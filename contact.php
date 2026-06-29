@@ -9,7 +9,7 @@ header('Access-Control-Allow-Methods: POST, GET, OPTIONS');
 header('Access-Control-Allow-Headers: Content-Type');
 
 // Configurações
-$to_email = 'romariom746@gmail.com'; // Altere para seu email
+$to_email = 'exemplo@email.com'; // Altere para seu email
 $log_file = 'contact_log.txt'; // Arquivo para registrar mensagens
 
 // Valida se é uma requisição POST
